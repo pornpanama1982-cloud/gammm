@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <title>💖 Valentine Surprise 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgm" src="assets/music.mp3" loop></audio>
+
+<div class="container">
+  <h1 id="title">Happy Valentine 💘</h1>
+
+  <p id="hint">💖 TOUCH ME 💖</p>
+
+  <div class="heart" onclick="startSurprise()">❤️</div>
+
+  <div id="step1" class="hidden">
+    <p>หม่ำๆให้หมดเลย</p>
+    <button onclick="nextStep()">รักมากๆๆๆๆๆๆๆ</button>
+  </div>
+
+  <div id="step2" class="hidden">
+    <p class="love-text">I LOVE YOU NA GAM 💖</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
